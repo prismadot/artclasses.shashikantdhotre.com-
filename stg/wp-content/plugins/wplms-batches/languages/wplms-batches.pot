@@ -1,0 +1,1620 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WPLMS Batches\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-12-01 18:51+0530\n"
+"PO-Revision-Date: 2020-12-01 18:51+0530\n"
+"Last-Translator: VibeThemes <vibethemes@gmail.com>\n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 1.6.10\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;"
+"_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: includes/batches/batches.php:29
+msgid "Batch"
+msgstr ""
+
+#: includes/batches/batches.php:98
+#, fuzzy
+msgid "Courses"
+msgstr "Cursussen"
+
+#: includes/batches/batches.php:99
+#, fuzzy
+msgid "Details"
+msgstr "Details required for Auto-Update"
+
+#: includes/batches/batches.php:105
+#, fuzzy
+msgid "Events"
+msgstr "Alle praktijksessies pagina Sidebar"
+
+# @ default
+#: includes/batches/batches.php:109
+msgid "Schedule"
+msgstr ""
+
+# @ text-domain
+#: includes/batches/batches.php:113
+#, fuzzy
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/batches/batches.php:167 includes/buy_batch/buy_batch_class.php:51
+#: vibebp/includes/class.api.php:831
+#, fuzzy
+msgid "Select Courses"
+msgstr "Cursussen"
+
+#: includes/batches/batches.php:172 vibebp/includes/class.api.php:839
+msgid "Students in Batch can only view courses connected to this batch"
+msgstr ""
+
+#: includes/batches/batches.php:179 vibebp/includes/class.api.php:846
+msgid "Enable Batch Duration"
+msgstr ""
+
+#: includes/batches/batches.php:180 vibebp/includes/class.api.php:847
+msgid "Overrides course duration for batch students"
+msgstr ""
+
+#: includes/batches/batches.php:186 vibebp/includes/class.api.php:854
+msgid "Batch Duration "
+msgstr ""
+
+#: includes/batches/batches.php:193 vibebp/includes/class.api.php:862
+msgid "Enable Batch Seats "
+msgstr ""
+
+#: includes/batches/batches.php:194 vibebp/includes/class.api.php:863
+msgid "Override course seats for batch students"
+msgstr ""
+
+#: includes/batches/batches.php:200 vibebp/includes/class.api.php:870
+msgid "Number of Seats"
+msgstr ""
+
+#: includes/batches/batches.php:205 vibebp/includes/class.api.php:876
+msgid "Enable Batch Leaderboard visibility to students"
+msgstr ""
+
+#: includes/batches/batches.php:211 vibebp/includes/class.api.php:882
+msgid "Enable Batch Start/End Date"
+msgstr ""
+
+#: includes/batches/batches.php:217 vibebp/includes/class.api.php:889
+msgid "Start Date"
+msgstr ""
+
+#: includes/batches/batches.php:224 vibebp/includes/class.api.php:896
+msgid "End Date"
+msgstr ""
+
+#: includes/batches/batches.php:231 vibebp/includes/class.api.php:903
+msgid "Enable Course access within Start/End Dates"
+msgstr ""
+
+#: includes/batches/batches.php:237 vibebp/includes/class.api.php:910
+msgid "Enable Off Schedule"
+msgstr ""
+
+#: includes/batches/batches.php:243 vibebp/includes/class.api.php:917
+msgid "Set Weekly off days"
+msgstr ""
+
+#: includes/batches/batches.php:249 vibebp/includes/class.api.php:925
+msgid "Set Monthly off days"
+msgstr ""
+
+#: includes/batches/batches.php:254 vibebp/includes/class.api.php:932
+msgid "Set specific dates"
+msgstr ""
+
+#: includes/batches/batches.php:260 vibebp/includes/class.api.php:940
+msgid "Enable Batch Timings"
+msgstr ""
+
+#: includes/batches/batches.php:270 vibebp/includes/class.api.php:960
+msgid "Enable Events for this batch"
+msgstr ""
+
+#: includes/batches/batches.php:276 vibebp/includes/class.api.php:966
+msgid "Batch Statistics Visibility"
+msgstr ""
+
+#: includes/batches/batches.php:281 vibebp/includes/class.api.php:983
+msgid "Hide \"Join/Request\" buttons, useful for Batch exclusivity."
+msgstr ""
+
+#: includes/batches/batches.php:288
+msgid ""
+"If this group is used as a Course Batch enable and configure below settings."
+msgstr ""
+
+#: includes/batches/batches.php:290
+msgid "Enable Course Batches for this Group"
+msgstr ""
+
+#: includes/batches/batches.php:316
+msgid "Save Batch Settings"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/batches/batches.php:384 includes/class.init.php:384
+#, fuzzy
+msgid "None"
+msgstr "Geen"
+
+# @ wplms-front-end
+#: includes/batches/batches.php:416
+#, fuzzy
+msgid "Minutes"
+msgstr "Minuten"
+
+#: includes/batches/batches.php:417
+msgid "Hour"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/batches/batches.php:418 includes/batches/batches.php:536
+#, fuzzy
+msgid "Day"
+msgstr "Gün"
+
+#: includes/batches/batches.php:419 includes/batches/batches.php:537
+msgid "Week"
+msgstr ""
+
+#: includes/batches/batches.php:420
+msgid "Fortnight"
+msgstr ""
+
+#: includes/batches/batches.php:421 includes/batches/batches.php:538
+msgid "Month"
+msgstr ""
+
+#: includes/batches/batches.php:422 includes/batches/batches.php:539
+msgid "Year"
+msgstr ""
+
+#: includes/batches/batches.php:452
+msgctxt "Batch settings"
+msgid "All Members"
+msgstr ""
+
+#: includes/batches/batches.php:453
+msgctxt "Batch settings"
+msgid "Mods & Admins"
+msgstr ""
+
+#: includes/batches/batches.php:454
+#, fuzzy
+msgctxt "Batch settings"
+msgid "Admins only"
+msgstr "Alleen Admins"
+
+#: includes/batches/batches.php:471 includes/batches/batches.php:738
+#: includes/class.init.php:490 includes/class.init.php:743
+#: includes/class.init.php:962 vibebp/includes/class.api.php:744
+msgid "Monday"
+msgstr ""
+
+#: includes/batches/batches.php:472 includes/batches/batches.php:739
+#: includes/class.init.php:491 includes/class.init.php:744
+#: includes/class.init.php:963 vibebp/includes/class.api.php:745
+msgid "Tuesday"
+msgstr ""
+
+#: includes/batches/batches.php:473 includes/batches/batches.php:740
+#: includes/class.init.php:492 includes/class.init.php:745
+#: includes/class.init.php:964 vibebp/includes/class.api.php:746
+msgid "Wednesday"
+msgstr ""
+
+#: includes/batches/batches.php:474 includes/batches/batches.php:741
+#: includes/class.init.php:493 includes/class.init.php:746
+#: includes/class.init.php:965 vibebp/includes/class.api.php:747
+msgid "Thursday"
+msgstr ""
+
+#: includes/batches/batches.php:475 includes/batches/batches.php:742
+#: includes/class.init.php:494 includes/class.init.php:747
+#: includes/class.init.php:966 vibebp/includes/class.api.php:748
+msgid "Friday"
+msgstr ""
+
+#: includes/batches/batches.php:476 includes/batches/batches.php:743
+#: includes/class.init.php:495 includes/class.init.php:748
+#: includes/class.init.php:967 vibebp/includes/class.api.php:749
+msgid "Saturday"
+msgstr ""
+
+#: includes/batches/batches.php:477 includes/batches/batches.php:744
+#: includes/class.init.php:496 includes/class.init.php:749
+#: includes/class.init.php:968 vibebp/includes/class.api.php:750
+msgid "Sunday"
+msgstr ""
+
+#: includes/batches/batches.php:491 vibebp/includes/class.api.php:764
+msgid "January"
+msgstr ""
+
+#: includes/batches/batches.php:492 vibebp/includes/class.api.php:765
+msgid "February"
+msgstr ""
+
+#: includes/batches/batches.php:493 vibebp/includes/class.api.php:766
+msgid "March"
+msgstr ""
+
+#: includes/batches/batches.php:494 vibebp/includes/class.api.php:767
+msgid "April"
+msgstr ""
+
+#: includes/batches/batches.php:495 vibebp/includes/class.api.php:768
+msgid "May"
+msgstr ""
+
+#: includes/batches/batches.php:496 vibebp/includes/class.api.php:769
+msgid "June"
+msgstr ""
+
+#: includes/batches/batches.php:497 vibebp/includes/class.api.php:770
+msgid "July"
+msgstr ""
+
+#: includes/batches/batches.php:498 vibebp/includes/class.api.php:771
+msgid "August"
+msgstr ""
+
+#: includes/batches/batches.php:499 vibebp/includes/class.api.php:772
+msgid "Sepetember"
+msgstr ""
+
+#: includes/batches/batches.php:500 vibebp/includes/class.api.php:773
+msgid "October"
+msgstr ""
+
+#: includes/batches/batches.php:501 vibebp/includes/class.api.php:774
+msgid "November"
+msgstr ""
+
+#: includes/batches/batches.php:502 vibebp/includes/class.api.php:775
+msgid "December"
+msgstr ""
+
+#: includes/batches/batches.php:526
+msgid ""
+"Batch timings can only be set for saved courses. Please set & save courses "
+"in batch and then check this section."
+msgstr ""
+
+#: includes/batches/batches.php:530
+#, php-format
+msgid "Batch Timings for course %s"
+msgstr ""
+
+#: includes/batches/batches.php:531 includes/batches/batches.php:711
+msgid "Start Time"
+msgstr ""
+
+#: includes/batches/batches.php:532 includes/batches/batches.php:712
+msgid "End Time"
+msgstr ""
+
+#: includes/batches/batches.php:533
+msgid "Every "
+msgstr ""
+
+#: includes/batches/batches.php:542
+msgid "Enable Course accessibility within Batch timings"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/batches/batches.php:569 includes/batches/batches.php:854
+#: includes/batches/create.php:294 includes/batches/create.php:342
+#: includes/batches/create.php:362 includes/batches/statistics.php:312
+#: includes/class.actions.php:234 includes/class.actions.php:290
+#: includes/class.actions.php:475 includes/class.init.php:283
+msgid "Security check Failed. Contact Administrator."
+msgstr ""
+
+#: includes/batches/batches.php:633
+msgid "Batch Details saved"
+msgstr ""
+
+#: includes/batches/batches.php:657 includes/class.functions.php:399
+#: includes/class.functions.php:407
+msgid "N.A"
+msgstr ""
+
+#: includes/batches/batches.php:679
+msgid "Batch Date"
+msgstr ""
+
+#: includes/batches/batches.php:685 includes/class.init.php:473
+#: includes/class.init.php:702 includes/class.init.php:918
+msgid "STARTS"
+msgstr ""
+
+#: includes/batches/batches.php:694 includes/class.init.php:481
+#: includes/class.init.php:710 includes/class.init.php:926
+msgid "ENDS"
+msgstr ""
+
+#: includes/batches/batches.php:701
+msgid "Batch Timings"
+msgstr ""
+
+#: includes/batches/batches.php:710 includes/batches/statistics.php:148
+#: vibebp/includes/class.api.php:1341
+#, fuzzy
+msgid "Course"
+msgstr "Cursus"
+
+#: includes/batches/batches.php:732
+msgid "Batch OFF Schedules"
+msgstr ""
+
+#: includes/batches/batches.php:736 includes/class.init.php:488
+#: includes/class.init.php:739 includes/class.init.php:958
+msgid "Weekly Schedule"
+msgstr ""
+
+#: includes/batches/batches.php:757
+msgid "Monthly Off Schedule"
+msgstr ""
+
+#: includes/batches/batches.php:767
+msgid "Annual Off Schedule"
+msgstr ""
+
+#: includes/batches/batches.php:781 includes/batches/create.php:120
+msgid "Batch Description"
+msgstr ""
+
+#: includes/batches/batches.php:1102 includes/batches/batches.php:1166
+msgid "You don't have permission to send emails"
+msgstr ""
+
+#: includes/batches/batches.php:1120
+msgid "Send Email to Batch Students"
+msgstr ""
+
+#: includes/batches/batches.php:1123
+#, fuzzy
+msgid "Subject"
+msgstr "Onderwerp"
+
+#: includes/batches/batches.php:1126
+msgid "Email Text"
+msgstr ""
+
+#: includes/batches/batches.php:1127
+msgid "(No HTML Allowed)"
+msgstr ""
+
+#: includes/batches/batches.php:1134
+msgid "Send Email"
+msgstr ""
+
+#: includes/batches/batches.php:1135
+msgid "Note: This may take a while depending on the size of the batch"
+msgstr ""
+
+#: includes/batches/batches.php:1160
+msgid "There was a security problem"
+msgstr ""
+
+#: includes/batches/batches.php:1175
+msgid "A subject is required"
+msgstr ""
+
+#: includes/batches/batches.php:1183
+msgid "Email text is required"
+msgstr ""
+
+#: includes/batches/batches.php:1206
+#, php-format
+msgid ""
+"%s\n"
+"\n"
+"\n"
+"\t\t  Sent by %s from the \"%s\" group: %s\n"
+"\n"
+"\t\t  ---------------------\n"
+"\t\t  "
+msgstr ""
+
+#: includes/batches/batches.php:1214
+#, php-format
+msgid "To unsubscribe from these emails please log in and go to: %s"
+msgstr ""
+
+#: includes/batches/batches.php:1225
+#, php-format
+msgid "The email was successfully sent to %d group members"
+msgstr ""
+
+#: includes/batches/create.php:46
+msgid "Connect course batches."
+msgstr ""
+
+#: includes/batches/create.php:59 includes/class.init.php:237
+#: includes/class.init.php:1131 includes/widgets/course_batches.php:16
+msgid "Course Batches"
+msgstr ""
+
+#: includes/batches/create.php:59
+msgid "Create/Manage batches for this course."
+msgstr ""
+
+#: includes/batches/create.php:88 includes/batches/create.php:328
+#: includes/batches/create.php:378
+msgid "View/Edit Event"
+msgstr ""
+
+#: includes/batches/create.php:104
+msgid "Select Existing batch"
+msgstr ""
+
+#: includes/batches/create.php:106
+msgid "Select a batch"
+msgstr ""
+
+#: includes/batches/create.php:108
+msgid "Add as Batch"
+msgstr ""
+
+#: includes/batches/create.php:112 includes/batches/create.php:121
+msgid "Create New Batch"
+msgstr ""
+
+#: includes/batches/create.php:114
+msgid "Batch Name"
+msgstr ""
+
+# @ default
+#: includes/batches/create.php:116
+#, fuzzy
+msgid "Public"
+msgstr "De publieke activiteit voor iedereen op deze site."
+
+# @ default
+#: includes/batches/create.php:117
+msgid "Private"
+msgstr ""
+
+#: includes/batches/create.php:118
+msgid "Hidden"
+msgstr ""
+
+#: includes/batches/create.php:129
+msgid "Add Course Batch"
+msgstr ""
+
+#: includes/batches/statistics.php:29
+msgid "Statistics"
+msgstr ""
+
+#: includes/batches/statistics.php:118
+msgctxt "Batch Leaderboard"
+msgid "Leaderboard"
+msgstr ""
+
+#: includes/batches/statistics.php:122 includes/batches/statistics.php:202
+#: includes/batches/statistics.php:296
+msgid "No Courses connected to Batch"
+msgstr ""
+
+#: includes/batches/statistics.php:146 vibebp/includes/class.api.php:1339
+msgid "Rank"
+msgstr ""
+
+#: includes/batches/statistics.php:147 includes/batches/statistics.php:335
+#: vibebp/includes/class.api.php:1110 vibebp/includes/class.api.php:1340
+#, fuzzy
+msgid "Student"
+msgstr "Student"
+
+#: includes/batches/statistics.php:149 includes/batches/statistics.php:345
+#: vibebp/includes/class.api.php:1120 vibebp/includes/class.api.php:1342
+msgid "Cumulative"
+msgstr ""
+
+#: includes/batches/statistics.php:180 includes/batches/statistics.php:395
+#: vibebp/includes/class.api.php:1170 vibebp/includes/class.api.php:1373
+msgctxt "Marks not available in batch statisitcs leaderboard"
+msgid "N.A"
+msgstr ""
+
+#: includes/batches/statistics.php:254
+msgid "Batch Statistics"
+msgstr ""
+
+#: includes/batches/statistics.php:258
+msgid "Total members in Batch"
+msgstr ""
+
+#: includes/batches/statistics.php:259
+msgid "Total Students in Batch"
+msgstr ""
+
+#: includes/batches/statistics.php:260
+msgid "Average Course percentage in Batch"
+msgstr ""
+
+#: includes/batches/statistics.php:261
+msgid "Students who got excellence Badge"
+msgstr ""
+
+#: includes/batches/statistics.php:262
+msgid "Students who earned certificate"
+msgstr ""
+
+#: includes/batches/statistics.php:267
+msgid "Average Marks in Batch "
+msgstr ""
+
+#: includes/batches/statistics.php:269
+msgctxt "Recalculate batch statistics"
+msgid "Recalculate"
+msgstr ""
+
+#: includes/batches/statistics.php:276
+msgid "Course Specific Statistics"
+msgstr ""
+
+#: includes/batches/statistics.php:286
+msgid "Get Stats"
+msgstr ""
+
+#: includes/batches/statistics.php:316 vibebp/includes/class.api.php:1091
+#, php-format
+msgid "Statistics for Course %s"
+msgstr ""
+
+#: includes/batches/statistics.php:336 vibebp/includes/class.api.php:1111
+msgid "Progress"
+msgstr ""
+
+#: includes/batches/statistics.php:339 vibebp/includes/class.api.php:1114
+#, fuzzy
+msgid "Quizzes"
+msgstr ""
+"Selecteer velden die alleen aan lesgevers leseenheden/testen/vragen getoond "
+"worden"
+
+#: includes/batches/statistics.php:342 vibebp/includes/class.api.php:1117
+msgid "Assignments"
+msgstr ""
+
+#: includes/buy_batch/buy_batch_class.php:50
+msgid "Name: "
+msgstr ""
+
+#: includes/buy_batch/buy_batch_class.php:52
+msgid "Select All Courses Available"
+msgstr ""
+
+#: includes/buy_batch/buy_batch_class.php:53
+msgid "Batch Seats"
+msgstr ""
+
+#: includes/buy_batch/buy_batch_class.php:54
+msgid "Buy Batch"
+msgstr ""
+
+#: includes/buy_batch/buy_batch_class.php:123
+msgid "Batch seats"
+msgstr ""
+
+#: includes/buy_batch/buy_batch_filters.php:48
+#: includes/buy_batch/buy_batch_filters.php:65
+msgid "Price Per Batch Seats"
+msgstr ""
+
+#: includes/buy_batch/buy_batch_filters.php:64
+msgid "Batch Seat Price"
+msgstr ""
+
+#: includes/class.actions.php:100
+msgid "Add member"
+msgstr ""
+
+#: includes/class.actions.php:102
+msgid "Enter student name to add"
+msgstr ""
+
+#: includes/class.actions.php:104
+msgid "Add Member"
+msgstr ""
+
+#: includes/class.actions.php:190
+msgid "Search for course batches"
+msgstr ""
+
+#: includes/class.actions.php:192
+msgid "Load Curriculum"
+msgstr ""
+
+#: includes/class.actions.php:192
+msgid "Save Curriculum"
+msgstr ""
+
+#: includes/class.actions.php:199 includes/class.actions.php:605
+#: includes/class.actions.php:649 includes/class.actions.php:654
+msgid "Security check failed !"
+msgstr ""
+
+#: includes/class.actions.php:238 includes/class.actions.php:294
+msgid "Invalid Course id, please edit a course"
+msgstr ""
+
+#: includes/class.actions.php:243 includes/class.actions.php:299
+msgid "Invalid Course Instructor"
+msgstr ""
+
+#: includes/class.actions.php:253
+msgid "Edit Unit"
+msgstr ""
+
+#: includes/class.actions.php:254 includes/class.actions.php:263
+msgid "Preview"
+msgstr ""
+
+#: includes/class.actions.php:255 includes/class.actions.php:264
+#: includes/class.actions.php:273
+msgid "Remove"
+msgstr ""
+
+#: includes/class.actions.php:256 includes/class.actions.php:265
+msgid "Delete"
+msgstr ""
+
+#: includes/class.actions.php:262
+msgid "Edit Quiz"
+msgstr ""
+
+#: includes/class.actions.php:341 includes/class.actions.php:359
+msgid "News"
+msgstr ""
+
+#: includes/class.actions.php:456
+msgid "Enroll in a batch to start the course. "
+msgstr ""
+
+#: includes/class.actions.php:483
+#, fuzzy
+msgid "User not in course"
+msgstr "Gebruikersactiviteit bekijken in deze cursus"
+
+#: includes/class.actions.php:641
+msgctxt "No users found in Course - admin - add users area"
+msgid "No Users found !"
+msgstr ""
+
+#: includes/class.actions.php:667
+msgid "Members add limit reached,No user added!"
+msgstr ""
+
+#: includes/class.admin.php:40
+msgid "Please activate Groups component in BuddyPress"
+msgstr ""
+
+#: includes/class.admin.php:44
+msgid "Please activate BuddyPress"
+msgstr ""
+
+#: includes/class.admin.php:51 includes/class.admin.php:102
+msgid "Force Batch enrollment"
+msgstr ""
+
+#: includes/class.admin.php:52 includes/class.admin.php:103
+#: includes/class.admin.php:104
+msgid "Students must be enrolled in a Batch to pursue this course"
+msgstr ""
+
+#: includes/class.admin.php:64 includes/class.admin.php:112
+msgid "Batch Display"
+msgstr ""
+
+#: includes/class.admin.php:65
+msgid "Batch Display Style"
+msgstr ""
+
+#: includes/class.admin.php:85 includes/class.admin.php:135
+msgid "Hide Expired Batches"
+msgstr ""
+
+#: includes/class.admin.php:86 includes/class.admin.php:137
+msgid "Hide expired batches from course page"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/class.admin.php:105 includes/class.admin.php:138
+msgid "NO"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/class.admin.php:105 includes/class.admin.php:138
+#, fuzzy
+msgid "YES"
+msgstr "Ja"
+
+#: includes/class.admin.php:113
+msgid "Batch display style"
+msgstr ""
+
+#: includes/class.admin.php:114
+msgid "Select batch display style on course home page"
+msgstr ""
+
+#: includes/class.admin.php:117
+msgid "Default"
+msgstr ""
+
+#: includes/class.admin.php:119
+msgid "2 Column Grid"
+msgstr ""
+
+#: includes/class.admin.php:121
+msgid "3 Column Grid"
+msgstr ""
+
+#: includes/class.admin.php:123
+msgid "List Style"
+msgstr ""
+
+#: includes/class.admin.php:125
+msgid "Sidebar Style"
+msgstr ""
+
+#: includes/class.admin.php:127 includes/widgets/course_batches.php:85
+msgid "Hide"
+msgstr ""
+
+#: includes/class.admin.php:136
+msgid "Hide Expired Course Batches"
+msgstr ""
+
+#: includes/class.api.php:170 vibebp/includes/class.api.php:176
+msgctxt "api"
+msgid "Batch"
+msgstr ""
+
+#: includes/class.api.php:192 includes/class.api.php:800
+#: includes/class.api.php:929 vibebp/includes/class.api.php:198
+#: vibebp/includes/class.api.php:1672 vibebp/includes/class.api.php:1843
+msgctxt "vibe"
+msgid "My batches exist you can run api"
+msgstr ""
+
+#: includes/class.api.php:199 vibebp/includes/class.api.php:205
+msgctxt "vibe"
+msgid "You are not enrolled in any batch"
+msgstr ""
+
+#: includes/class.api.php:206 includes/class.api.php:466
+#: includes/class.api.php:664 includes/class.api.php:684
+#: includes/class.api.php:907 includes/class.api.php:938
+#: vibebp/includes/class.api.php:212 vibebp/includes/class.api.php:714
+#: vibebp/includes/class.api.php:1536 vibebp/includes/class.api.php:1556
+#: vibebp/includes/class.api.php:1821 vibebp/includes/class.api.php:1852
+msgctxt "vibe"
+msgid "Buddypress group not active or wplms-batch plugin not activated"
+msgstr ""
+
+#: includes/class.api.php:446
+msgctxt "vibe"
+msgid "Description"
+msgstr ""
+
+#: includes/class.api.php:447
+msgctxt "vibe"
+msgid "Members"
+msgstr ""
+
+#: includes/class.api.php:448
+msgctxt "vibe"
+msgid "Activity"
+msgstr ""
+
+#: includes/class.api.php:449 vibebp/includes/class.api.php:674
+msgctxt "vibe"
+msgid "News"
+msgstr ""
+
+#: includes/class.api.php:460 vibebp/includes/class.api.php:708
+msgctxt "vibe"
+msgid "My batches exist"
+msgstr ""
+
+#: includes/class.api.php:491 vibebp/includes/class.api.php:1042
+msgctxt "vibe"
+msgid "Batch Members"
+msgstr ""
+
+#: includes/class.api.php:498 vibebp/includes/class.api.php:1049
+msgctxt "vibe"
+msgid "Batch Activities"
+msgstr ""
+
+#: includes/class.api.php:505 vibebp/includes/class.api.php:1056
+msgctxt "vibe"
+msgid "Batch News"
+msgstr ""
+
+#: includes/class.api.php:516 vibebp/includes/class.api.php:1074
+msgctxt "vibe"
+msgid ""
+"Buddypress group,members or activity not active or wplms-batch plugin not "
+"activated"
+msgstr ""
+
+#: includes/class.api.php:588 vibebp/includes/class.api.php:1460
+msgctxt "vibe"
+msgid "has joined the group"
+msgstr ""
+
+#: includes/class.api.php:807 vibebp/includes/class.api.php:1679
+msgctxt "vibe"
+msgid "No more groups"
+msgstr ""
+
+#: includes/class.api.php:886 vibebp/includes/class.api.php:1766
+msgctxt "vibe"
+msgid "Invalid Course !"
+msgstr ""
+
+#: includes/class.api.php:899 vibebp/includes/class.api.php:1813
+msgctxt "vibe"
+msgid "Batches exist you can run api"
+msgstr ""
+
+#: includes/class.api.php:950 vibebp/includes/class.api.php:1864
+msgctxt "vibe"
+msgid "Not access to course"
+msgstr ""
+
+#: includes/class.api.php:960 vibebp/includes/class.api.php:1874
+msgctxt "vibe"
+msgid "Enroll in a batch"
+msgstr ""
+
+#: includes/class.api.php:982 vibebp/includes/class.api.php:1896
+msgctxt "vibe"
+msgid "Course is accessible with batches"
+msgstr ""
+
+#: includes/class.api.php:1013 includes/class.api.php:1043
+#: vibebp/includes/class.api.php:1939 vibebp/includes/class.api.php:1969
+msgctxt "vibe"
+msgid "You have joined the batch"
+msgstr ""
+
+#: includes/class.api.php:1019 includes/class.api.php:1049
+#: vibebp/includes/class.api.php:1945 vibebp/includes/class.api.php:1975
+msgctxt "vibe"
+msgid "You have not joined the batch"
+msgstr ""
+
+#: includes/class.api.php:1026 includes/class.api.php:1056
+#: vibebp/includes/class.api.php:1952 vibebp/includes/class.api.php:1982
+msgctxt "vibe"
+msgid "You are already member of this batch"
+msgstr ""
+
+#: includes/class.api.php:1033 vibebp/includes/class.api.php:1959
+msgctxt "vibe"
+msgid "Member limit reached in batch"
+msgstr ""
+
+#: includes/class.api.php:1067 vibebp/includes/class.api.php:1993
+msgctxt "vibe"
+msgid "You have been removed from batch"
+msgstr ""
+
+#: includes/class.api.php:1073 vibebp/includes/class.api.php:1999
+msgctxt "vibe"
+msgid "You have been not removed from batch"
+msgstr ""
+
+#: includes/class.config.php:115
+msgid "Unable to contact server"
+msgstr ""
+
+#: includes/class.filters.php:217
+msgid "WPLMS Batch Settings"
+msgstr ""
+
+#: includes/class.filters.php:221
+msgid "Enable Batch Course Visibility switch"
+msgstr ""
+
+#: includes/class.filters.php:223
+msgid ""
+"Enable \"BATCH COURSE VISIBILITY\" switch in batch settings, enabling "
+"\"BATCH COURSE VISIBILITY\" switch would restrict course visbility for batch "
+"students to batch courses"
+msgstr ""
+
+#: includes/class.filters.php:227
+msgid "Enable Course auto subscribe for Batch students"
+msgstr ""
+
+#: includes/class.filters.php:229
+msgid "Students in Batch are automatically subscribed to Batch courses"
+msgstr ""
+
+#: includes/class.filters.php:233
+msgid "Enable Batch specific curriculums"
+msgstr ""
+
+#: includes/class.filters.php:235
+msgid "Adds ability to load different curriculum for batches"
+msgstr ""
+
+#: includes/class.filters.php:239
+msgid "Enable Enroll Now Button in Batch on Course Page"
+msgstr ""
+
+#: includes/class.filters.php:241
+msgid ""
+"Adds the Enroll Now button for all users even non logged in users on course "
+"page"
+msgstr ""
+
+#: includes/class.filters.php:245
+msgid "Enable Buy Batch"
+msgstr ""
+
+#: includes/class.filters.php:247
+#, php-format
+msgid "Enables wplms buy batch shortcode. %s Tutorial %s"
+msgstr ""
+
+#: includes/class.filters.php:319 vibebp/includes/class.filters.php:175
+msgid "Enroll in Batch"
+msgstr ""
+
+#: includes/class.functions.php:163
+#, php-format
+msgid "Batch starts in %s"
+msgstr ""
+
+#: includes/class.functions.php:171 includes/class.functions.php:186
+#: includes/class.functions.php:196 includes/class.functions.php:207
+msgid "Course Not Available"
+msgstr ""
+
+#: includes/class.functions.php:250
+#, php-format
+msgid "Batch timing available in %s"
+msgstr ""
+
+#: includes/class.functions.php:257
+#, php-format
+msgid "Batch timings over %s ago %s"
+msgstr ""
+
+#: includes/class.functions.php:261
+msgid "Course Not Available Today."
+msgstr ""
+
+#: includes/class.init.php:75
+msgctxt "Enroll into batch popup message."
+msgid "Are you sure you want to enroll into this batch ?"
+msgstr ""
+
+#: includes/class.init.php:76
+msgctxt "enrolled label"
+msgid "Enrolled"
+msgstr ""
+
+#: includes/class.init.php:77
+msgctxt "calculating stats for course"
+msgid "Calculating stats..."
+msgstr ""
+
+#: includes/class.init.php:108
+msgid "No course found in batch"
+msgstr ""
+
+#: includes/class.init.php:292
+msgid "Unable to allocate to batch"
+msgstr ""
+
+#: includes/class.init.php:364
+msgid "Select a WPLMS Course Batch"
+msgstr ""
+
+#: includes/class.init.php:368
+msgid "Choose a course batches"
+msgstr ""
+
+#: includes/class.init.php:398
+msgid "Course Batch"
+msgstr ""
+
+#: includes/class.init.php:399
+msgid "Connect a Course batch to this event"
+msgstr ""
+
+#: includes/class.init.php:412
+msgid "WPLMS Course Batch"
+msgstr ""
+
+#: includes/class.init.php:438
+#, fuzzy
+msgid "Courses Included"
+msgstr "Cursussen inbegrepen"
+
+#: includes/class.init.php:449
+msgid "Batch Details"
+msgstr ""
+
+#: includes/class.init.php:451
+#, fuzzy
+msgid "MEMBERS"
+msgstr "Leden"
+
+#: includes/class.init.php:507
+msgid "Batch News"
+msgstr ""
+
+#: includes/class.init.php:512
+msgid "No news for this batch !"
+msgstr ""
+
+#: includes/class.init.php:601 includes/class.init.php:820
+#, php-format
+msgid "Group logo of %s"
+msgstr ""
+
+#: includes/class.init.php:615 includes/widgets/course_batches.php:164
+#: includes/widgets/course_batches.php:185
+msgid "Enrolled"
+msgstr ""
+
+#: includes/class.init.php:639 includes/class.init.php:862
+#: includes/class.init.php:1060 includes/class.init.php:1216
+msgid "SEATS FULL"
+msgstr ""
+
+#: includes/class.init.php:648 includes/class.init.php:896
+#: includes/class.init.php:1064
+msgid "SEATS"
+msgstr ""
+
+#: includes/class.init.php:719 includes/class.init.php:938
+msgid "TIMINGS"
+msgstr ""
+
+#: includes/class.init.php:733 includes/class.init.php:952
+msgid "Every"
+msgstr ""
+
+#: includes/class.init.php:767 includes/class.init.php:783
+#: includes/class.init.php:986 includes/class.init.php:1001
+#: includes/class.init.php:1104 includes/class.init.php:1120
+#: includes/class.init.php:1189 includes/class.init.php:1208
+msgid "Enroll Now"
+msgstr ""
+
+#: includes/class.init.php:832 includes/class.init.php:1034
+#: includes/class.init.php:1155
+msgid "enrolled"
+msgstr ""
+
+#: includes/class.updater.php:177
+#, php-format
+msgid ""
+"There is a new version of %1$s available. <a target=\"_blank\" class="
+"\"thickbox\" href=\"%2$s\">View version %3$s details</a>."
+msgstr ""
+
+#: includes/class.updater.php:184
+#, php-format
+msgid ""
+"There is a new version of %1$s available. <a target=\"_blank\" class="
+"\"thickbox\" href=\"%2$s\">View version %3$s details</a> or <a href=\"%4$s"
+"\">update now</a>."
+msgstr ""
+
+#: includes/class.updater.php:324
+msgid "You do not have permission to install plugin updates"
+msgstr ""
+
+#: includes/class.updater.php:324
+#, fuzzy
+msgid "Error"
+msgstr "Fout bij het ophalen van twitterlimiet"
+
+#: includes/class.v4.php:103 includes/widgets/batch_courses.php:16
+#, fuzzy
+msgid "Batch Courses"
+msgstr "Cursussen"
+
+#: includes/class.v4.php:107 includes/widgets/course_batches.php:84
+msgid "Show"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/class.v4.php:111
+#, fuzzy
+msgid "No"
+msgstr "Geen"
+
+#: includes/widgets/batch_courses.php:32
+#: includes/widgets/course_batches.php:32
+#: includes/widgets/profile_batches.php:32
+msgid "Controls"
+msgstr ""
+
+#: includes/widgets/batch_courses.php:40
+#: includes/widgets/profile_batches.php:40
+msgid "Background color"
+msgstr ""
+
+#: includes/widgets/batch_courses.php:49
+#: includes/widgets/profile_batches.php:49
+msgid "Border Color"
+msgstr ""
+
+#: includes/widgets/batch_courses.php:58
+#: includes/widgets/profile_batches.php:58
+msgid "Text Color"
+msgstr ""
+
+# @ wplms-front-end
+#: includes/widgets/batch_courses.php:67 includes/widgets/batch_courses.php:69
+#: includes/widgets/profile_batches.php:67
+#: includes/widgets/profile_batches.php:69
+#, fuzzy
+msgid "content"
+msgstr "Devam Et"
+
+#: includes/widgets/course_batches.php:40
+msgid "Style"
+msgstr ""
+
+#: includes/widgets/course_batches.php:44
+msgid "List"
+msgstr ""
+
+#: includes/widgets/course_batches.php:45
+msgid "Block"
+msgstr ""
+
+#: includes/widgets/course_batches.php:46
+msgid "Card"
+msgstr ""
+
+#: includes/widgets/course_batches.php:54
+msgid "Block Size"
+msgstr ""
+
+#: includes/widgets/course_batches.php:82
+msgid "Show Enrol Button"
+msgstr ""
+
+#: includes/widgets/course_batches.php:192
+msgid "Enrol Now"
+msgstr ""
+
+#: includes/widgets/profile_batches.php:16
+#, fuzzy
+msgid "Profile Batches"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.api.php:413
+msgctxt "api"
+msgid "Batch could not be created."
+msgstr ""
+
+#: vibebp/includes/class.api.php:416
+msgctxt "api"
+msgid "Group could not be created."
+msgstr ""
+
+#: vibebp/includes/class.api.php:673
+#, fuzzy
+msgctxt "vibe"
+msgid "Courses"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.api.php:675
+msgctxt "vibe"
+msgid "Statistics"
+msgstr ""
+
+#: vibebp/includes/class.api.php:697
+msgctxt "vibe"
+msgid "Manage"
+msgstr ""
+
+#: vibebp/includes/class.api.php:823
+msgid "Enable Batch"
+msgstr ""
+
+#: vibebp/includes/class.api.php:824
+msgid "Enable batch for this group"
+msgstr ""
+
+#: vibebp/includes/class.api.php:950
+#, fuzzy
+msgctxt ""
+msgid "Select"
+msgstr "Cursussen"
+
+# @ wplms-front-end
+#: vibebp/includes/class.api.php:951
+#, fuzzy
+msgctxt ""
+msgid "Day"
+msgstr "Gün"
+
+#: vibebp/includes/class.api.php:952
+msgctxt ""
+msgid "Week"
+msgstr ""
+
+#: vibebp/includes/class.api.php:953
+msgctxt ""
+msgid "Month"
+msgstr ""
+
+#: vibebp/includes/class.api.php:954
+msgctxt ""
+msgid "Year"
+msgstr ""
+
+#: vibebp/includes/class.api.php:969
+msgctxt ""
+msgid "All"
+msgstr ""
+
+#: vibebp/includes/class.api.php:972
+msgctxt ""
+msgid "Mods"
+msgstr ""
+
+#: vibebp/includes/class.api.php:975
+#, fuzzy
+msgctxt ""
+msgid "Admins"
+msgstr "Alleen Admins"
+
+#: vibebp/includes/class.api.php:1035
+#, fuzzy
+msgctxt "vibe"
+msgid "Batch Courses"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.api.php:1063
+msgctxt "vibe"
+msgid "Batch Stats"
+msgstr ""
+
+#: vibebp/includes/class.api.php:1252
+msgctxt ""
+msgid "Average Course percentage in Batch"
+msgstr ""
+
+#: vibebp/includes/class.api.php:1254
+msgctxt ""
+msgid "Students who got excellence Badge"
+msgstr ""
+
+#: vibebp/includes/class.api.php:1256
+msgctxt ""
+msgid "Students who earned certificate"
+msgstr ""
+
+#: vibebp/includes/class.api.php:1258
+msgctxt ""
+msgid "Total Students in Batch"
+msgstr ""
+
+#: vibebp/includes/class.api.php:1259
+msgctxt ""
+msgid "Total members in Batch"
+msgstr ""
+
+#: vibebp/includes/class.api.php:1332
+msgctxt ""
+msgid "No stats found"
+msgstr ""
+
+#: vibebp/includes/class.api.php:2019
+msgid "No curriculum found"
+msgstr ""
+
+#: vibebp/includes/class.api.php:2041
+#, fuzzy
+msgid "Batch Curriculum saved"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.filters.php:70 vibebp/includes/class.filters.php:72
+#, fuzzy
+msgid "Batch Curriculums"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.filters.php:159
+#, fuzzy
+msgctxt ""
+msgid "Batches"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.filters.php:248
+msgctxt "tab batch"
+msgid "Batch"
+msgstr ""
+
+#: vibebp/includes/class.init.php:160
+msgctxt ""
+msgid "Enrolled"
+msgstr ""
+
+#: vibebp/includes/class.init.php:161
+msgctxt ""
+msgid "Enroll"
+msgstr ""
+
+#: vibebp/includes/class.init.php:162
+msgctxt ""
+msgid "Seats"
+msgstr ""
+
+#: vibebp/includes/class.init.php:163
+msgctxt ""
+msgid "Seats Full"
+msgstr ""
+
+#: vibebp/includes/class.init.php:164
+#, fuzzy
+msgctxt ""
+msgid "Select course to load stats"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.init.php:165
+msgctxt ""
+msgid "Leaderboard"
+msgstr ""
+
+#: vibebp/includes/class.init.php:166
+msgctxt ""
+msgid "Recalculate"
+msgstr ""
+
+#: vibebp/includes/class.init.php:167
+msgctxt ""
+msgid "Recalculated"
+msgstr ""
+
+#: vibebp/includes/class.init.php:168
+msgctxt ""
+msgid "Settings saved"
+msgstr ""
+
+#: vibebp/includes/class.init.php:169
+msgctxt ""
+msgid "COURSE SPECIFIC STATISTICS"
+msgstr ""
+
+#: vibebp/includes/class.init.php:170
+msgctxt ""
+msgid "Loaded"
+msgstr ""
+
+#: vibebp/includes/class.init.php:171
+msgctxt "api call"
+msgid "Date"
+msgstr ""
+
+#: vibebp/includes/class.init.php:172
+#, fuzzy
+msgctxt "api call"
+msgid "Course"
+msgstr "Cursus"
+
+#: vibebp/includes/class.init.php:173
+msgctxt "api call"
+msgid "Commissions"
+msgstr ""
+
+#: vibebp/includes/class.init.php:174
+msgctxt "api call"
+msgid "of"
+msgstr ""
+
+#: vibebp/includes/class.init.php:175
+msgctxt "api call"
+msgid "Go"
+msgstr ""
+
+#: vibebp/includes/class.init.php:176
+#, fuzzy
+msgctxt "api call"
+msgid "Student"
+msgstr "Student"
+
+#: vibebp/includes/class.init.php:177
+msgctxt "api call"
+msgid "Select a date"
+msgstr ""
+
+#: vibebp/includes/class.init.php:178
+msgctxt "api call"
+msgid "Select start date"
+msgstr ""
+
+#: vibebp/includes/class.init.php:179
+msgctxt "api call"
+msgid "Select end date"
+msgstr ""
+
+#: vibebp/includes/class.init.php:180
+#, fuzzy
+msgctxt "api call"
+msgid "Select a course"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.init.php:181
+msgctxt "api call"
+msgid "No records found"
+msgstr ""
+
+#: vibebp/includes/class.init.php:182
+msgctxt "api call"
+msgid "No batches found"
+msgstr ""
+
+#: vibebp/includes/class.init.php:183
+#, fuzzy
+msgctxt "api call"
+msgid "Select a student"
+msgstr "Student"
+
+#: vibebp/includes/class.init.php:184
+#, fuzzy
+msgctxt "api call"
+msgid "Search student"
+msgstr "Student"
+
+#: vibebp/includes/class.init.php:185
+msgctxt "api call"
+msgid "Cancel"
+msgstr ""
+
+#: vibebp/includes/class.init.php:186
+msgctxt "api call"
+msgid "Request Payouts"
+msgstr ""
+
+#: vibebp/includes/class.init.php:187
+msgctxt "api call"
+msgid "Payout Requested"
+msgstr ""
+
+#: vibebp/includes/class.init.php:188
+msgctxt "api call"
+msgid "Last requested on"
+msgstr ""
+
+#: vibebp/includes/class.init.php:189
+msgctxt ""
+msgid "Add New"
+msgstr ""
+
+#: vibebp/includes/class.init.php:190
+#, fuzzy
+msgctxt ""
+msgid "Course Batches"
+msgstr "Cursussen"
+
+#: vibebp/includes/class.init.php:191
+msgctxt ""
+msgid "Create Batch"
+msgstr ""
+
+#: vibebp/includes/class.init.php:192
+msgctxt ""
+msgid "Edit Batch"
+msgstr ""
+
+#: vibebp/includes/class.init.php:193
+msgctxt ""
+msgid "Select Batch"
+msgstr ""
+
+#: vibebp/includes/class.init.php:194
+msgctxt ""
+msgid "Hidden"
+msgstr ""
+
+#: vibebp/includes/class.init.php:195
+msgctxt ""
+msgid "Private"
+msgstr ""
+
+# @ default
+#: vibebp/includes/class.init.php:196
+#, fuzzy
+msgctxt ""
+msgid "Public"
+msgstr "De publieke activiteit voor iedereen op deze site."
+
+#: vibebp/includes/class.init.php:197
+msgctxt ""
+msgid "Save"
+msgstr ""
+
+#: vibebp/includes/class.init.php:198
+msgctxt ""
+msgid "Start time"
+msgstr ""
+
+#: vibebp/includes/class.init.php:199
+msgctxt ""
+msgid "End time"
+msgstr ""
+
+#: vibebp/includes/class.init.php:200
+msgctxt ""
+msgid "Every"
+msgstr ""
+
+#: vibebp/includes/class.init.php:201
+msgctxt ""
+msgid "Add new batch"
+msgstr ""
+
+#: vibebp/includes/class.init.php:202
+msgctxt "batches"
+msgid "Batch Title"
+msgstr ""
+
+#: vibebp/includes/class.init.php:203
+msgctxt "batches"
+msgid "Load batch curriculum"
+msgstr ""
+
+#: vibebp/includes/class.init.php:204
+msgctxt "batches"
+msgid "Save batch curriculum"
+msgstr ""
+
+#: wplms-batches.php:51
+#, php-format
+msgid ""
+"WPLMS Batches requires an active BuddyPress Groups component, %s click here "
+"to enable %s"
+msgstr ""
+
+#: wplms-batches.php:55
+msgid "WPLMS Batches requires BuddyPress to be installed and active."
+msgstr ""
+
+# @ wplms-front-end
+#~ msgid "Continue"
+#~ msgstr "Devam Et"
+
+# @ wplms-front-end
+#~ msgid "Seconds"
+#~ msgstr "Saniye"
+
+# @ wplms-front-end
+#, fuzzy
+#~ msgid "Second Order"
+#~ msgstr "Saniye"

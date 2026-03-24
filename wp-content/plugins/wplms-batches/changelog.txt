@@ -1,0 +1,301 @@
+* 4.4
+* nocache and post param for cache first
+* reload on enrolled
+* hide expired batches in course batches elementor block
+* do not show enrol button if user cannot enrol
+* 4.3.7
+* batch courses
+* list batch list enrol button fixes
+* course batch cart link fixes
+* batch tabs filter
+* edit batch not working properly fix
+* 4.3.6
+* enrol now button not showing fix
+* file included when batches active
+* check for WPLMS_PLUGIN_DIR
+* 4.3.5
+* batches init at bp. include
+* 4.3.4
+* remove debugger
+* batches were not deleting issue fix
+* error fix while adding user to batch
+* 4.3.3
+* fix for batch being removed
+* 4.3.2
+* batches 4.0 check
+* batch repeatable show in course creation fixed
+* 4.3.1
+* translations updated
+* 4.3
+* save batch backend fix
+* multiple batch connection with course added
+* minified scripts
+* Open batch from course
+* Loading icon in Tab
+* Redirect to Course from Batch
+* 4.3
+* check for cart link
+* cart link should show only when batch variation is there or user is not member
+* course batches fixes
+* batch purchase link logic first
+* batches enrol fix
+* 4.2
+* finalising batch curriculums
+* batches final
+* enqueue scripts only where required
+* empty check
+* remove scripts when not 4.0
+* create field ui changes
+* save batch show batch only if enabled
+* build files
+* 4.1
+* index.html
+* single course page batches
+* new group restrictions
+* course batches
+* batch tab conditionally added
+* search in batches
+* 4.0
+* translations updated
+* 4.0
+* preparing for 4.0
+* fixes
+* filter in buy batch
+* filter in buy batch
+* batch exclusive(not working in new directory)
+* build files
+* handle batch start date , timings , schedule , enrol in batch required
+* batch settings working
+* 2.2
+* members not adding when count is equal fix
+* group admin can not add more than seats fixed
+* Revert "add members to batch fixed for $bp"
+* add members to batch fixed for $bp
+* enable batch curriculum check added
+* end date view snapshot fixed
+* conditional logic in fields
+* leadaerboard
+* stats fixed
+* batch stats
+* settings fixes and bare styling
+* settings saved
+* one error fix
+* batch fields
+* fields added
+* send data to course context create course
+* $order->user_id to $order->get_user_id()
+* batch select create
+* create batch
+* vibebp batches init
+* filter on enroll now button if already enrolled to check some arbitrary conditions
+* batch duartion issue fixed
+* update url
+* batch prepare error fixed
+* admin mod added in description and price error fixed
+* new check fixes
+* group tracker fixed
+* student not added with batch duration issue fix
+* 2.1
+* query fixed for different parameter
+* query changed
+* groups api
+* meta value added in batch ocurses
+* wplms.io
+* display batch hook
+* meta value added in batch ocurses
+* wplms.io
+* display batch hook
+* batch api filter added for settings
+* description removed from api
+* query fixed
+* tracker added
+* removing unnecessary string and convert to timestamp
+* upcoming batches api added
+* filter added for  btach tab value
+* filter for batch directory page added
+* group and batch filter added
+* batch page tabs added with pagination
+* batch page tab memeber function added
+* course access fixed for force enroll ment
+* batch seats enroll fixed from wallet
+* my course access batch fixed
+* batch accessibility added for my course api
+* access to course batch user-id function added
+* getting setting for batch
+* batch setting fetched
+* buy option from wallet api
+* hidden group will not be listed
+* batch api initiated
+* print_r removed
+* wplms.io patch
+* Revert "wplms.io patch"
+* wplms.io patch
+* 2.0
+* actions on batch save setting to support addition of custom settings to batch
+* batch duration not reflecting on course if set
+* schedule not working fix
+* patch to be applies for wplms.io
+* Revert "vibethemes.comn to wplm.io"
+* vibethemes.comn to wplm.io
+* 1.9
+* enroll now button showing event thouhgh its disabled from course admin
+* buy batch issues when used buy batch shortcode two times on same page , issue with limited batch seats cannot buy batch fixes
+* hidden batch not event shown to members fix
+* php 7.1 error fix
+* Hook in batch statisitcs
+* use function instead of postmeta
+* Fix in front end course creator
+* disable add member if its a buy batch
+* Fatal error on checkout page after order completion bug fixed
+* Admin check for buy batch limitations added
+* Admin check added when showing add users to batch form
+* Batches not loading on the front end editor in case of wpml bug fixed.
+* Leaderboard in batch statistics not visible to group admin bug fixed
+* Admin not able to access batch statistics bug fixed.
+* changelog
+* 1.8
+* Batch events in course bug
+* Expired batches not hidding in other display styles bug fixed
+* Author added in wplms batches
+* changelog
+* 1.7
+* Same name users adding in group bug fixed.
+* Single hidden batch not showing any batch in course bug fixed.
+* Add members option not visible to group admin other than website admin fixed.
+* Buy batch not hidding the batch seats and courses bug fixed.
+* batch Script and style files not including on single course page bug fixed.
+* Notices fixed
+* Translation issues fixed.
+* Auto subscribe check missing while adding users to course added.
+* Text Domain missing in statistics file bug fixed
+* Function exists check added for woocommerce currency symbol
+* Warning fixed on batch statistics page.
+* 1.6
+* 1.6
+* get_course_batches function changed for displaying batch order
+* Batch order in front end course edit page js added
+* Stats bug for different batch curriculum bug fixed
+* Expired Batches hidden from the course page
+* Hide expired batches setting added in course settings.
+* Batch stats showing wrong badges and certificates bug fixed.
+* The batch news showing wrong user avatar fixed.
+* Assignment stats not showing in batch stats bug fixed.
+* Batch details added in Batch tab
+* Checkbox for selcting all available courses added in buy batch
+* Wrong user avatar showing in batch news fixed
+* Enroll now button not working in sidebar style bug fixed.
+* Priority increased for including the buy batch files
+* Buy Batch Shortcode not working in some cases fixed.
+* Notices fixed.
+* translation bug with the substring function fixed.
+* 1.5.3
+* Batch schedule not showing bug fixed.
+* 1.5.2
+* Batch display style bug fixed.
+* 1.5.1
+* Batches settings not saving in the front end bug fixed.
+* sidebar batch not displaying on other course tabs bug fixed.
+* Students join batch joins gets enrolled in course simultaneously.
+* Buy Batch shortcode not working for non logged in users bug fixed
+* symbols and fixes
+* 1.5
+* empty check added and user added in the course connected to the batch.
+* Add students in group from front end feature added.
+* buy batch settings array filter bug fixed.
+* Tutorial link added for buy batch.
+* None option removed from the buy batch select courses options.
+* Batch Seats incremented by 1 for administrator.
+* Buy Batch setting check added.
+* Buy Batch setting added in lms settings.
+* Buy Batch JS added.
+* Buy Batch css added.
+* Group Created and product purchased and user redirected to the course page
+* Price per seat added in course settings.
+* Buy Batch Shortcode added.
+* Buy Batch Files included in the plugin.
+* Revamped Batches settings structure.
+* empty item check
+* 1.4.1
+* Enrol in batch after purchase bug fixed.
+* 1.4 version update
+* Woocommerce class check
+* add_member fix
+* 1.4
+* empty check missing from batch admins
+* Add user to course added in group from backend.
+* New batch sidebar style added.
+* users enrolled in batch after puchasing
+* Add to cart link added on enroll now button
+* Enroll Now button switch added in lms settings
+* Added 'wplms_bacthes_extras' action
+* Some text domain issue fixed
+* 1.3
+* language files
+* is_object check
+* endtime fix
+* batch_ids warning fix
+* Batch specific curriculum setting
+* Front end curriculum fix
+* warning message fix for visibility
+* Check if BP groups is enabled
+* Batch curriculum
+* image strech issue.
+* 1.2.1
+* reload page after join to batch
+* Load select2 script only on groups page
+* Event Fields Bug fix
+* batch image size
+* v1.2
+* userid bug fix
+* fixes for modern theme.
+* enrolled label fix
+* End date calculation fix
+* included End date in Course access restricitons
+* Enroll now button bug fix
+* Enrollment and restriction by count
+* enroll falg test
+* Admin add students fix
+* removed stats comment
+* 1.2
+* Batch display types
+* Statistics control for batches
+* empty batch ids check
+* Batch class added
+* 2nd batch enrollment bug
+* 1.1
+* emoty batches check
+* brackets bug
+* vibe themes url missing
+* empty batches missing
+* Buddypress active check
+* Off schedule removed from from batch dates
+* is member checks
+* Email only displayed to Batch admins and Mods
+* hide stats when not a batch
+* batch course auto subscribe
+* batch exclusivity
+* accessibility function update
+* Batch courses display in directory
+* Remove batch warning
+* version1.0
+* batches css
+* batch slug
+* create
+* statistics slug
+* ajax enroll to course
+* join wplms button filter
+* updated functions file
+* Batch template class
+* batches 0.1
+* Accessibility
+* Batch average rating function TBD
+* Batch Statistics part 1
+* Batch statistics
+* Start course filters
+* Batch is_user function
+* Batch timing functions
+* Batch news slider
+* 0.9
+* front end batch creation
+* Batch parameters
+* 0.1

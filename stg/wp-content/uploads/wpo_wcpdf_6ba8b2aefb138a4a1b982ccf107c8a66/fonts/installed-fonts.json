@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/OpenSans-Normal",
+        "bold": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/OpenSans-Bold",
+        "italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/OpenSans-Italic",
+        "bold_italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/Segoe-Normal",
+        "bold": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/Segoe-Bold",
+        "italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/Segoe-Italic",
+        "bold_italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/RobotoSlab-Normal",
+        "bold": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/RobotoSlab-Bold",
+        "italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/currencies",
+        "bold": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/currencies",
+        "italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/currencies",
+        "bold_italic": "\/home\/u946701582\/domains\/artclasses.shashikantdhotre.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_6ba8b2aefb138a4a1b982ccf107c8a66\/fonts\/currencies"
+    }
+}
